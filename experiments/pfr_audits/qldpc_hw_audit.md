@@ -1,10 +1,10 @@
 # 7-Gate Gold Standard Audit Dossier — Priority 4 (`qldpc-hw`)
 
 - **Track:** Priority 4 — Hardware-Aware 2D Quantum LDPC Codes for Superconducting Biplanar & Neutral-Atom AOD Layouts
-- **Package Dir:** `/Users/drakestapleton/workspace/omega-principia/experiments/impact_qldpc_hw/`
+- **Package Dir:** `experiments/impact_qldpc_hw/`
 - **Auditor:** `verifier` (Hostile-Referee 7-Gate Audit)
 - **Verdict:** **PASS (Gates 1–5 & 7 CLEARED; Gate 6 pending `@publisher` manuscript draft)**
-- **Standalone Skeptic Verifier:** `/Users/drakestapleton/workspace/omega-principia/experiments/pfr_audits/verify_qldpc_hw_skeptic.py` (`SKEPTIC_PASS` in `14.47 ms`, zero external dependencies, shares zero code with author)
+- **Standalone Skeptic Verifier:** `experiments/pfr_audits/verify_qldpc_hw_skeptic.py` (`SKEPTIC_PASS` in `14.47 ms`, zero external dependencies, shares zero code with author)
 
 ---
 
@@ -25,7 +25,7 @@
 - Author's `exports/verify_qldpc_hw.py` also passed (`ALL 8/8 VERIFIED in 0.028s`).
 
 ## Gate 3 — Lean 4.36.0 Audit on Spark: PASS
-- Independently re-verified `/home/drakestapleton/.elan/bin/lean` (Lean 4.36.0) on `lean/QLDPCHardwareCodes.lean`:
+- Independently re-verified `lean` (Lean 4.36.0) on `lean/QLDPCHardwareCodes.lean`:
   - `rc = 0`, `0` warnings, `0 sorry`, `0 native_decide`, `0` Mathlib, zero custom axioms/unsafe/extern.
   - `16/16` theorems: `13/16` axiom-free `[]`, `3/16` strictly `[propext, Quot.sound]`.
   - `6` universal semantic theorems (`univ_bb_css_commutation`, `univ_bb_weight_bound`, `univ_bb_biplanar_partition`, `univ_circular_ladder_face_closure`, `univ_surface_code_overhead_ratio`, `univ_aod_cnot_depth_seven`), `4` concrete witnesses, and `6/6` formal broken-model refutations (`neg_ctrl_1_*` .. `neg_ctrl_6_*`).
@@ -42,4 +42,4 @@
 
 ## Gate 7 — Hostile Referee Stress Test & Mandatory Gate 6 Requirements for `@publisher`
 1. **Mandatory Distance Epistemic Honesty:** Explicitly state (matching `QLDPC_HW_RECEIPT.md` line 22) that $d$ for the 3 novel codes (`[[180,8,16]]`, `[[216,12,12]]`, `[[216,8,14]]`) is certified as a tight upper bound $d \le d_{\text{wit}}$ via 2,000-round randomized information-set `QDistRnd` with explicit non-trivial logical witnesses ($v \in \ker(H_X) \setminus \operatorname{rowsp}(H_Z)$) verified in Lean 4 and Python, and that exhaustive branch-and-bound enumeration over all $\binom{180}{15}$ subsets was not executed.
-2. **Sole-Author Voice & Skeptic Verifier:** Enforce `I`/`my`/`me` (zero `we`/`our`/`us`), `AI Tooling Disclosure`, vector TikZ biplanar/AOD diagram, Standing-vs-Ours table, `OVERFULL_HBOX: 0`, and attach `/Users/drakestapleton/workspace/omega-principia/experiments/pfr_audits/verify_qldpc_hw_skeptic.py` via `--attach`.
+2. **Sole-Author Voice & Skeptic Verifier:** Enforce `I`/`my`/`me` (zero `we`/`our`/`us`), `AI Tooling Disclosure`, vector TikZ biplanar/AOD diagram, Standing-vs-Ours table, `OVERFULL_HBOX: 0`, and attach `experiments/pfr_audits/verify_qldpc_hw_skeptic.py` via `--attach`.

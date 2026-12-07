@@ -1,6 +1,6 @@
 === WAVE 1 LIVE 48-SM BLACKWELL GB10 CERTIFICATION ===
 TIMESTAMP_UTC=2026-12-02T09:39:17Z
-VFIO_HOLDER= 105072 /home/drakestapleton/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h
+VFIO_HOLDER= 105072 ~/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h
 --- 1. HMMA.16816.F32.BF16 Exact Unitary Gram: BH(46, 6) ---
 QUANTUM_GB10_HMMA_UNITARY_GRAM n=46 q=6 vram_slice=0x0C100000..0x0C3FFFFF
 GB10_HMMA_UNITARY_GRAM_PASS n=46 re_diffs=0 im_diffs=0 neg_ctrl_diffs=1012 gpu_us=638 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=6144 gemm_shape=64x64x48_BF16_HMMA16816

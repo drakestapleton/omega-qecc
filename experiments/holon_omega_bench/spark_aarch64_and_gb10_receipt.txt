@@ -47,4 +47,4 @@ OMSC01_HOLON_OMEGA_BENCH_SM121_1PFLOP (48 SMs, 384 warps, slice 0x0C000000, OMMA
   scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=524288 gemm_shape=8192x64B_NVFP4_E2M1_OMMA_SF_SP_168128 peak_sm121_tflops=992.520 peak_pflops=0.992 total_tflops_executed=230.897
 OMSC01_HOLON_OMEGA_BENCH_SM121_1PFLOP: PASS
 xid_after=0 XID_DELTA=0
-root      105072       1  1 Dec01 ?        00:17:54 /home/drakestapleton/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h
+root      105072       1  1 Dec01 ?        00:17:54 ~/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h

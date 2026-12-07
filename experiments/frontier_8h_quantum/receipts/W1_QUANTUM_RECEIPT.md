@@ -34,13 +34,13 @@
 - `broken_model_controls` / `negative_controls`: 8 independent Lean-refuted broken models (`neg_ctrl_1_bh46_flip_a0`, `neg_ctrl_2_bh46_flip_b1`, `neg_ctrl_3_bh74_flip_a0`, `neg_ctrl_4_bh74_flip_b1`, `neg_ctrl_5_wrong_sign_block_bh46`, `neg_ctrl_6_bh46_wrong_diag`, `neg_ctrl_7_bh74_wrong_diag`, `neg_ctrl_8_no_conjugation_fails_bh46`).
 
 ## 5. Live 48-SM Blackwell GB10 Silicon Certification (`FULL_WORKLOAD_GPU_PASS`, `XID_DELTA=0`)
-- Hardware: NVIDIA GB10 (`SM 12.1`, 48 SMs, 384 warps, 12,288 threads) via resident VFIO v3 holder PID 105072 (`/home/drakestapleton/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h`, untouched), private VRAM slice `0x0C000000..0x0DFFFFFF`, serialized under `flock -w 120 /tmp/frontier8h_gb10.lock` with paired `CLAIM`/`RELEASE` in `~/handoffs/BOARD.md`.
+- Hardware: NVIDIA GB10 (`SM 12.1`, 48 SMs, 384 warps, 12,288 threads) via resident VFIO v3 holder PID 105072 (`~/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h`, untouched), private VRAM slice `0x0C000000..0x0DFFFFFF`, serialized under `flock -w 120 /tmp/frontier8h_gb10.lock` with paired `CLAIM`/`RELEASE` in `~/handoffs/BOARD.md`.
 - Verbatim silicon output (`receipts/w1_gb10_cert_verbatim.txt`):
 
 ```text
 === WAVE 1 LIVE 48-SM BLACKWELL GB10 CERTIFICATION ===
 TIMESTAMP_UTC=2026-12-02T09:39:17Z
-VFIO_HOLDER= 105072 /home/drakestapleton/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h
+VFIO_HOLDER= 105072 ~/work/omega-1b-qa/bin/omega-vfio-compute-32g-v3 8 -h
 --- 1. HMMA.16816.F32.BF16 Exact Unitary Gram: BH(46, 6) ---
 QUANTUM_GB10_HMMA_UNITARY_GRAM n=46 q=6 vram_slice=0x0C100000..0x0C3FFFFF
 GB10_HMMA_UNITARY_GRAM_PASS n=46 re_diffs=0 im_diffs=0 neg_ctrl_diffs=1012 gpu_us=638 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=6144 gemm_shape=64x64x48_BF16_HMMA16816

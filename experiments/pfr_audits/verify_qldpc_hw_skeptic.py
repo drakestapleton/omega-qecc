@@ -86,7 +86,7 @@ def verify_mtx(mtx_path: Path, expected_rows: list[list[int]], n: int):
 def main() -> int:
     t0 = time.perf_counter()
     root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(
-        "/Users/drakestapleton/workspace/omega-principia/experiments/impact_qldpc_hw"
+        str(Path(__file__).resolve().parent.parent / "impact_qldpc_hw")
     )
     exports = root / "exports"
     cat = json.loads((exports / "qldpc_hw_catalog.json").read_text())
