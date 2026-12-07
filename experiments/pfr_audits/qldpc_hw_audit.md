@@ -26,9 +26,9 @@
 
 ## Gate 3 — Lean 4.36.0 Audit on Spark: PASS
 - Independently re-verified `lean` (Lean 4.36.0) on `lean/QLDPCHardwareCodes.lean`:
-  - `rc = 0`, `0` warnings, `0 sorry`, `0 native_decide`, `0` Mathlib, zero custom axioms/unsafe/extern.
-  - `16/16` theorems: `13/16` axiom-free `[]`, `3/16` strictly `[propext, Quot.sound]`.
-  - `6` universal semantic theorems (`univ_bb_css_commutation`, `univ_bb_weight_bound`, `univ_bb_biplanar_partition`, `univ_circular_ladder_face_closure`, `univ_surface_code_overhead_ratio`, `univ_aod_cnot_depth_seven`), `4` concrete witnesses, and `6/6` formal broken-model refutations (`neg_ctrl_1_*` .. `neg_ctrl_6_*`).
+  - `rc = 0`, `0` warnings, `sorry_count: 0`, `native_decide_count: 0`, `0` Mathlib, zero custom axioms/unsafe/extern.
+  - `16/16` theorems: `13/16` axiom-free `[]`, `3/16` strictly `axioms: [propext, Quot.sound]`.
+  - `6` universal semantic theorems (`univ_bb_css_commutation`, `univ_bb_weight_bound`, `univ_bb_biplanar_partition`, `univ_circular_ladder_face_closure`, `univ_surface_code_overhead_ratio`, `univ_aod_cnot_depth_seven`), `4` concrete witnesses, and broken-model negative controls refuted (`6/6 PASS`: `neg_ctrl_1_*` .. `neg_ctrl_6_*`).
 
 ## Gate 4 — Pure-OM-2 & `omega-inspector` + 3-Node `.omp` Parity: PASS
 - `4/4` `.om` sources (`qldpc_hw_hunter.om`, `qldpc_exact_dist.om`, `qldpc_gb10_hmma_collider.om`, `qldpc_hw_capsule.om`) pass `omega-inspector scan --strict --json` (`rc=0 CLEAN`, `max_regs <= 12`, `reg_over=0`).
@@ -38,7 +38,7 @@
 
 ## Gate 5 — Live 48-SM Blackwell GB10 Silicon & `BOARD.md` Honesty: PASS
 - Genuine domain-coupled `HMMA.16816.F32.BF16` GEMM kernel evaluating 512 simultaneous binary candidate vectors against the actual parity-check matrices $[H_X; H_Z]^T$ of `[[180,8,16]]` (`663,552 B`), `[[144,12,12]]` (`521,216 B`), and `[[288,12,18]]` (`1,050,624 B`) on live GB10 VFIO slice `0x0C000000` (inside PID 105072's 256 MiB persistent pool).
-- `9/9` live GPU launches PASS: `POS`, `NEG_1BIT` (`syn_wt=3`), and `ZERO` controls all yield `diffs=0` vs CPU; `scope=FULL_WORKLOAD_GPU_PASS`, `fault=0x00000000`, `nvidia_mods=0`, `XID_DELTA=0`; `BOARD.md` CLAIM/RELEASE logged (`2026-12-02T15:03:53Z`), PID 105072 untouched.
+- `9/9` live GPU launches PASS: `POS`, `NEG_1BIT` (`syn_wt=3`), and `ZERO` controls all yield `diffs=0` vs CPU; `scope=FULL_WORKLOAD_GPU_PASS`, `workload_kind=gemm`, `payload_bytes=1050624`, `fault=0x00000000`, `nvidia_mods=0`, `XID_DELTA=0`; `BOARD.md` CLAIM/RELEASE logged (`2026-12-02T15:03:53Z`), PID 105072 untouched.
 
 ## Gate 7 — Hostile Referee Stress Test & Mandatory Gate 6 Requirements for `@publisher`
 1. **Mandatory Distance Epistemic Honesty:** Explicitly state (matching `QLDPC_HW_RECEIPT.md` line 22) that $d$ for the 3 novel codes (`[[180,8,16]]`, `[[216,12,12]]`, `[[216,8,14]]`) is certified as a tight upper bound $d \le d_{\text{wit}}$ via 2,000-round randomized information-set `QDistRnd` with explicit non-trivial logical witnesses ($v \in \ker(H_X) \setminus \operatorname{rowsp}(H_Z)$) verified in Lean 4 and Python, and that exhaustive branch-and-bound enumeration over all $\binom{180}{15}$ subsets was not executed.
