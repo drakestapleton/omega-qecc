@@ -1,6 +1,10 @@
 <p align="center"><img src="assets/profile.jpg" width="240" alt="omega-qecc emblem" /></p>
 
-# `omega-qecc` — Quantum Error-Correcting Codes, `codetables.de` Records & 2D qLDPC
+# `omega-qecc` — Loop 3 Permissionless Scoreboards: Quantum Error-Correcting Codes, `codetables.de` Records & 2D qLDPC
+
+> **Machine-Native Habitat & Loop 3 Positioning (Permissionless Scoreboards, Not Gatekeepers):** Zero cold-outreach pitches to skeptical maintainers and zero waiting in line for journal peer review. `omega-qecc` is the quantum coding-theory scoreboard engine inside the **Machine-Native Habitat & Closed-Loop Compounding** stack — external credibility comes strictly from self-verifying, permissionless wins on canonical open coding-theory leaderboards (`162` live-unbeaten `codetables.de` stabilizer QECC entries + hardware-aware 2D qLDPC codes) and reproducible single-command offline verification challenges (`sh scripts/verify_omega_qecc.sh`).
+>
+> **Non-Negotiable Epistemic Floor:** `0 sorry`, `0 native_decide`, `-DwarningAsError=true`, mandatory load-bearing negative controls and mutation kills (`6/6` Lean 4 `neg_ctrl_*` refuted + `3/3` single-symbol $\mathbb{F}_4$ tamper kills), multi-node bit-exact parity across `24/24` 672-byte `OMSC01` capsules, `gpu_verdict: NOT_RUN` (`CPU_ONLY`), and explicit `OPEN` / `NOT_RUN` / `NOT_QUALIFIED` boundaries. Nothing for sale, no login, no telemetry.
 
 ## What This Unlocks
 Quantum computers lose information rapidly to environmental noise unless logical qubits are protected inside error-correcting codes. `omega-qecc` packages **162 live-unbeaten binary stabilizer QECC parameter records (`d = 5..18`)** against Markus Grassl's `codetables.de` table (live-audited `2026-12-06`, `+1` minimum distance across 8 headline root codes including `[[189, 131, 10]]_2`, `[[252, 192, 10]]_2`, and `[[189, 137, 9]]_2`), alongside **hardware-aware 2D Bivariate-Bicycle (BB) qLDPC codes** (`BB(15x6) [[180, 8, 16]]`, `BB(18x6) [[216, 12, 12]]`, `BB(12x9) [[216, 8, 14]]`) engineered for thickness-2 biplanar superconducting couplers and depth-7 CNOT schedules — backed by **100% pure seeded Omega (`OM-2`) verifiers**, **standalone Magma distance scripts**, **Lean 4 formal theorems**, and **24 live Zenodo `OMSC01` capsules**.
