@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/gate_holon_lorentz_gauge.sh -- End-to-end verification gate for Track 3
 set -eu
 

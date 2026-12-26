@@ -31,7 +31,7 @@ sh scripts/verify_omega_qecc.sh
 ```
 
 This standalone script verifies:
-1. Canonical `Apache-2.0 WITH LLVM-exception` `LICENSE` digest (`c4cdd93a...`), zero C/C++/CUDA files (`.c`/`.h`/`.cu`), and zero private host paths.
+1. Canonical [MIT License](LICENSE) `LICENSE`, zero C/C++/CUDA files (`.c`/`.h`/`.cu`), and zero private host paths.
 2. Exact 162-row `beaten_162_codetables.csv` audit plus exact $\mathbb{F}_4$ rank, Hermitian self-orthogonality ($H \cdot \overline{H}^T = 0$), and 1-symbol tamper negative controls on all three flagship generator matrices (`H_189_131_10_GF4.txt`, `H_252_192_10_GF4.txt`, `H_189_137_9_GF4.txt`).
 3. Cryptographic integrity of all **24 / 24** 3-node `OMSC01` capsules (`paper/*.omp`) via `omega-inspector verify-capsule`.
 4. Static hazard scan (`omega-inspector scan --strict`, `rc=0 CLEAN`) and live native compilation + execution of `src/omsci_pfr_qldpc_hw.om` (verifying `BB(15x6)`, `BB(18x6)`, `BB(12x9)`, `BB(12x6)`, `BB(12x12)` CSS orthogonality, weight/degree bounds, biplanar partition, and logical witnesses).
@@ -90,4 +90,4 @@ Standalone zero-Mathlib `proofs/PfrQldpcHw.lean` compiles cleanly under Lean `4.
 
 ## License & Author
 - **Author:** M. Drake Stapleton (ORCID [0009-0002-6890-7111](https://orcid.org/0009-0002-6890-7111))
-- **License:** `Apache-2.0 WITH LLVM-exception` (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+- **License:** [MIT License](LICENSE) (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).

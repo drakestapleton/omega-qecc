@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/publish_holon_external_audit.sh -- Publish OMSC01 CIRISAI/CIRISHolon external audit to live Zenodo
 set -eu
 

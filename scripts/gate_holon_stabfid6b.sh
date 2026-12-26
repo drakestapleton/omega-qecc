@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/gate_holon_stabfid6b.sh -- Full Track 1 (STABFID-6B) verification gate
 set -eu
 

@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/publish_holon_stabfid6b.sh -- Live Zenodo-only publisher for holon_stabfid6b
 set -eu
 

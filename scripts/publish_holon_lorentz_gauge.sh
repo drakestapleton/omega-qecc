@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/publish_holon_lorentz_gauge.sh -- Live Zenodo-only publisher for Track 3
 set -eu
 

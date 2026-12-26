@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/gate_holon_omega_bench.sh -- Reproducible Track 4 gate (Pure OM-2, WASM, OMSC01, tectonic, receipt-lint)
 set -eu
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

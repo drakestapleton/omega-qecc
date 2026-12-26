@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/gate_holon_external_audit.sh -- Reproducible OMSC01 gate for the CIRISAI/CIRISHolon external audit
 set -eu
 
